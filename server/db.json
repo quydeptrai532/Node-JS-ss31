@@ -1,0 +1,28 @@
+{
+  "posts": [
+    {
+      "id": 1,
+      "title": "Giới thiệu ReactJS",
+      "image": "https://avatarmoi.com/wp-content/uploads/2025/06/Gai-xinh-mong-cang-dep.webp",
+      "content": "Bài viết giới thiệu về thư viện ReactJS và cách ứng dụng trong phát triển web.",
+      "date": "2025-09-10",
+      "status": true
+    },
+    {
+      "id": 2,
+      "title": "NodeJS Cơ bản",
+      "image": "https://avatarmoi.com/wp-content/uploads/2025/06/Anh-mong-to-gai-xinh-Viet.webp",
+      "content": "Tìm hiểu NodeJS và cách xây dựng server API đơn giản.",
+      "date": "2025-09-12",
+      "status": true
+    },
+    {
+      "id": 3,
+      "title": "Hướng dẫn TypeScript",
+      "image": "https://avatarmoi.com/wp-content/uploads/2025/06/Gai-xinh-body-mong-to.webp",
+      "content": "Bài viết này sẽ giúp bạn hiểu rõ hơn về TypeScript và lợi ích của nó trong dự án lớn.",
+      "date": "2025-09-15",
+      "status": true
+    }
+  ]
+}
